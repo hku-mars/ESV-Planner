@@ -29,6 +29,7 @@
 
 ## Updates
 
+* **Nov. 2026** - Our new work on mobile manipulators, [KC-SVSDF](https://github.com/hku-mars/KC-SVSDF), is under review at IEEE RA-L. The code will be released upon acceptance.
 * **Oct. 2026** - Code released, with three demos: an L-shaped, a T-shaped and a rectangular robot.
 * **2025** - Our paper was accepted by [IEEE/RSJ IROS 2025](https://doi.org/10.1109/IROS60139.2025.11247085).
 
